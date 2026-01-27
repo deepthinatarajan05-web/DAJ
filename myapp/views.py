@@ -1,0 +1,11 @@
+from django.shortcuts import render
+#from django.http import HttpResponse
+
+# Create your views here.
+#def home(request):
+    #  return HttpResponse("hello")
+      
+def home(request):
+      return render(request, 'myapp/home.html')
+def detail(request):
+      return render(request, 'myapp/detail.html')
